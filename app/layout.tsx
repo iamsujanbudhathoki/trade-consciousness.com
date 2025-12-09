@@ -28,6 +28,7 @@ export default function RootLayout({
         <ProgressBarProvider>
           {children}
 
+
           <MobileBottomNav />
           <Toaster position="top-center" richColors />
           <Analytics />
